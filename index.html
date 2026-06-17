@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World Cup 2026 Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚽ FIFA World Cup 2026 Analytics Dashboard</h1>
+        <p>Track teams, rankings and match predictions</p>
+    </header>
+
+    <section class="stats-container">
+        <div class="card">
+            <h2>48</h2>
+            <p>Teams</p>
+        </div>
+
+        <div class="card">
+            <h2>104</h2>
+            <p>Matches</p>
+        </div>
+
+        <div class="card">
+            <h2>16</h2>
+            <p>Host Cities</p>
+        </div>
+
+        <div class="card">
+            <h2>3</h2>
+            <p>Host Countries</p>
+        </div>
+    </section>
+
+    <section class="teams">
+        <h2>Top Teams</h2>
+
+        <div class="team-list">
+            <div class="team-card">
+                <h3>Argentina 🇦🇷</h3>
+                <p>FIFA Ranking: 1</p>
+            </div>
+
+            <div class="team-card">
+                <h3>France 🇫🇷</h3>
+                <p>FIFA Ranking: 2</p>
+            </div>
+
+            <div class="team-card">
+                <h3>Brazil 🇧🇷</h3>
+                <p>FIFA Ranking: 3</p>
+            </div>
+
+            <div class="team-card">
+                <h3>England 🏴</h3>
+                <p>FIFA Ranking: 4</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="predictor">
+        <h2>Match Predictor</h2>
+
+        <select id="team1">
+            <option>Argentina</option>
+            <option>France</option>
+            <option>Brazil</option>
+            <option>England</option>
+        </select>
+
+        <select id="team2">
+            <option>France</option>
+            <option>Argentina</option>
+            <option>Brazil</option>
+            <option>England</option>
+        </select>
+
+        <button onclick="predictWinner()">Predict Winner</button>
+
+        <h3 id="result"></h3>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
